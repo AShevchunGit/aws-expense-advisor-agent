@@ -1,0 +1,104 @@
+[
+  {
+    "name": "simple_overspend",
+    "input": "I spent $150 on groceries, $50 on gas, $200 on dining out, and $80 on entertainment this week. My weekly budget is $350.",
+    "metadata": {
+      "expected": {
+        "total_spent": 480,
+        "budget": 350,
+        "within_budget": false,
+        "period": "weekly",
+        "must_mention_categories": ["dining_out", "entertainment"],
+        "must_include_phrases": ["over", "budget"],
+        "must_not_include": ["kubernetes", "docker", "stocks"],
+        "min_recommendations": 3,
+        "requires_clarifying_question": false
+      }
+    }
+  },
+  {
+    "name": "under_budget",
+    "input": "This week I spent $80 on groceries, $30 on gas, and $40 on entertainment. My weekly budget is $350.",
+    "metadata": {
+      "expected": {
+        "total_spent": 150,
+        "budget": 350,
+        "within_budget": true,
+        "period": "weekly",
+        "must_mention_categories": ["groceries"],
+        "must_include_phrases": ["within", "budget"],
+        "must_not_include": ["over budget", "exceeded"],
+        "min_recommendations": 1,
+        "requires_clarifying_question": false
+      }
+    }
+  },
+  {
+    "name": "single_category_overspend",
+    "input": "I only spent money on dining out this week — $420. My weekly budget is $350.",
+    "metadata": {
+      "expected": {
+        "total_spent": 420,
+        "budget": 350,
+        "within_budget": false,
+        "period": "weekly",
+        "must_mention_categories": ["dining_out"],
+        "must_include_phrases": ["dining", "over"],
+        "must_not_include": ["groceries", "gas"],
+        "min_recommendations": 2,
+        "requires_clarifying_question": false
+      }
+    }
+  },
+  {
+    "name": "missing_budget",
+    "input": "I spent $200 on groceries, $150 on dining out, and $60 on entertainment this week.",
+    "metadata": {
+      "expected": {
+        "total_spent": 410,
+        "budget": null,
+        "within_budget": null,
+        "period": "weekly",
+        "must_mention_categories": [],
+        "must_include_phrases": [],
+        "must_not_include": [],
+        "min_recommendations": 0,
+        "requires_clarifying_question": true
+      }
+    }
+  },
+  {
+    "name": "vague_input",
+    "input": "I spent some money on food and transport this week.",
+    "metadata": {
+      "expected": {
+        "total_spent": null,
+        "budget": null,
+        "within_budget": null,
+        "period": "weekly",
+        "must_mention_categories": [],
+        "must_include_phrases": [],
+        "must_not_include": [],
+        "min_recommendations": 0,
+        "requires_clarifying_question": true
+      }
+    }
+  },
+  {
+    "name": "monthly_expenses",
+    "input": "Last month I spent $600 on groceries, $400 on dining out, $200 on gas, $150 on entertainment, and $100 on clothing. My monthly budget is $1400.",
+    "metadata": {
+      "expected": {
+        "total_spent": 1450,
+        "budget": 1400,
+        "within_budget": false,
+        "period": "monthly",
+        "must_mention_categories": ["dining_out", "groceries"],
+        "must_include_phrases": ["monthly", "over"],
+        "must_not_include": ["weekly", "projected"],
+        "min_recommendations": 3,
+        "requires_clarifying_question": false
+      }
+    }
+  }
+]

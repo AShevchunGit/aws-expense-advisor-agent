@@ -1,0 +1,35 @@
+{
+  "recommended_weekly_budget_percentages": {
+    "groceries": 0.30,
+    "dining_out": 0.15,
+    "gas": 0.10,
+    "transportation": 0.10,
+    "entertainment": 0.10,
+    "utilities": 0.15,
+    "healthcare": 0.05,
+    "clothing": 0.05,
+    "other": 0.10
+  },
+  "category_tips": {
+    "dining_out": "Consider meal prepping on weekends to reduce weekday dining costs. Aim for home-cooked meals 4-5 days a week.",
+    "entertainment": "Look for free community events, library resources, or rotate streaming subscriptions to reduce costs.",
+    "groceries": "Plan meals weekly and use a shopping list to avoid impulse buying. Buy seasonal produce and compare unit prices.",
+    "gas": "Consider carpooling, combining errands into single trips, or using public transit when possible.",
+    "clothing": "Try seasonal sales, thrift stores, or a capsule wardrobe approach for quality items at lower cost.",
+    "utilities": "Review subscriptions quarterly and cancel unused services. Use energy-efficient appliance settings.",
+    "healthcare": "Prioritize preventive care to avoid costly treatments later. Use generic medications when appropriate.",
+    "transportation": "Compare ride-share costs with public transit. A monthly transit pass may be cheaper if commuting daily.",
+    "other": "Track miscellaneous spending closely — it often hides recurring subscriptions or impulse purchases."
+  },
+  "budget_categories": [
+    "groceries",
+    "dining_out",
+    "gas",
+    "transportation",
+    "entertainment",
+    "utilities",
+    "healthcare",
+    "clothing",
+    "other"
+  ]
+}
